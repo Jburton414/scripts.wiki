@@ -4,7 +4,7 @@ This script downloads an XML file from www.delicious.com and transforms it into 
 
 USAGE  
 
-To use the script make a delicious account (if you do not already have one) and add some bookmarks. Make sure the script is executable (if not run $sudo chmod +x deliciousToHtml.sh) and then type deliciousToHtml.sh. You will be prompted for your username and password. After entering your credentials, curl is used to download the xml file from Delicious and then awk is used to parse then output the information in HTML.  
+To use the script make a delicious account (if you do not already have one) and add some bookmarks. Make sure the script is executable (if not run $sudo chmod +x deliciousToHtml.sh) and then type deliciousToHtml.sh. You will be prompted for your username and password. After entering your credentials, curl is used to download the XML file from Delicious and then awk is used to parse the XML file the information in HTML.  
 
 NOTES  
 
