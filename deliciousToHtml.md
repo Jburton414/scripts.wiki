@@ -1,6 +1,6 @@
 DESCRIPTION  
 
-This script downloads an XML file from www.delicious.com and transforms it into HTML. It is how I make backups of my bookmarks. Eventually, this script is intended to become a tool used synch Pocket and Delicious accounts and make a local backup in the form of a web page. 
+This script downloads an XML file from www.delicious.com and transforms it into HTML. It is how I make backups of my bookmarks. Eventually, this script is intended to become a tool used to synch Pocket and Delicious accounts and make a local backup in the form of a web page. 
 
 USAGE  
 
